@@ -81,14 +81,6 @@ Developed intelligent game strategies for a dynamic multiplayer environment invo
 
 ---
 
-### 📢 RWTH Job Alert Bot
-
-An automated Telegram bot that monitors RWTH student assistant job postings and instantly sends notifications when new positions matching selected keywords become available.
-
-🔗 https://github.com/yasashwinigutta/rwth-job-alert-bot
-
----
-
 💡 **More coming soon!**
 
 My GitHub may still be young, but I'm a fast learner who enjoys turning ideas into working solutions. Expect more repositories covering robotics, machine learning, computer vision, and autonomous systems as I continue building throughout my Master's at RWTH Aachen.
